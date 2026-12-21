@@ -40,6 +40,10 @@ This builds on my [Active Directory Home Lab](https://github.com/akanji-code/act
 
 ![Canned responses](screenshots/09-canned-responses.png)
 
+![Help topics staff choose from in the portal](screenshots/44-portal-help-topics.png)
+
+![Agent dashboard with ticket activity and statistics](screenshots/45-agent-dashboard.png)
+
 ## Build issues I fixed
 
 Setting up the server went wrong a few times. Working out why was some of the most useful practice in the lab.
@@ -200,8 +204,10 @@ Users raised every ticket from PC01 through the portal. I worked each one as the
 
 ![Transferred to Security with IOCs](screenshots/35-ticket6-transfer-to-security.png)
 
-### Ticket 7 – "Sales lead needs to read HR policies"
+### Ticket 7 – "Sales lead needs to read HR policies" (#354523)
 - **Issue:** The Sales team lead (Onuchi Kalu) needed to read the HR Policies folder but got "Access denied". The rest of the HR share had to stay private.
+- **Triage (Tier 1):** The HR folder holds confidential data, so the change needs the data owner's (HR manager's) approval and belongs with Tier 2. I logged an internal note, told the user what would happen next, and transferred the ticket to IT Infrastructure (Tier 2).
+- **Approval (Tier 2):** Hannah Smith added Sherry Jimoh (HR) to the ticket to approve the access.
 - **Action:**
   1. Created a group, `HR-Policies-Read`, and added the user to it.
   2. Gave the group read-only NTFS permissions on `C:\Shares\HR\Policies`.
@@ -213,6 +219,8 @@ Users raised every ticket from PC01 through the portal. I worked each one as the
   - When share and NTFS permissions both apply, the stricter one wins.
   - The Effective Access tab shows which of the two is blocking.
   - Always test that the user can't open what they shouldn't, as well as what they should.
+
+![Escalated to Tier 2 with HR added for approval](screenshots/43-ticket7-escalated-to-tier2.png)
 
 ![Access denied before](screenshots/36-ticket7-access-denied-before.png)
 
