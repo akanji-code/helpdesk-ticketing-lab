@@ -2,7 +2,7 @@
 
 I built a working IT help desk on my own PC: an osTicket server on Ubuntu Linux, connected to my Active Directory domain. Then I worked real support tickets through it from start to finish, with SLAs, escalation between support tiers, approvals and audit notes.
 
-This builds on my [Active Directory Home Lab](https://github.com/akanji-code/active-directory-home-lab).
+This builds on my [Active Directory Home Lab](https://github.com/akanji-code/active-directory-home-lab). The joiner and leaver tickets are automated with PowerShell in my [PowerShell AD User Automation](https://github.com/akanji-code/powershell-ad-user-automation) lab.
 
 ## Lab setup
 
